@@ -4,8 +4,8 @@
 
 ---------------------------------------------------------------- CONFIG
 local CONFIG = {
-    START_WEBHOOK = "",     -- isi webhook Discord kamu sendiri kalau mau (kosong = off)
-    ROOM_WEBHOOK  = "",     -- log tiap game (kosong = off)
+    START_WEBHOOK = "https://discord.com/api/webhooks/1582152865013698621/HNQ8X3-3G7esO1l8tY5EC05hXOtLju6N5ay5vblaG84RLL-zC7cr4ShHcyE209sWirrk",     -- isi webhook Discord kamu sendiri kalau mau (kosong = off)
+    ROOM_WEBHOOK  = "https://discord.com/api/webhooks/1582153301070184519/nBxh9vzKGCZoZtibkbDUt8ZEBUmHYTyX3LMD5rFG7BmmxBBiJ7b3PGPe_ppPTIhPqh1y",     -- log tiap game (kosong = off)
     USE_GHOST_FLY = false,  -- pengganti [C] Modfly (EditToggle "Ghost Fly"); default off
     SPECIAL_LOSER_USER_ID = 777,
 }
